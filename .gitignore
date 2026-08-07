@@ -2,3 +2,5 @@ test.txt.bak
 test2.txt.bak
 test3.txt.bak 
 test4.txt.bak 
+.bak 
+*.bak 
