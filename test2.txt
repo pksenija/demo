@@ -1,2 +1,1 @@
 Drugi tekstualni fajl! 
-I added a new line that is supposed to be deleted
